@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Disable Google AI Mode",
+  "version": "1.0.0",
+  "description": "Removes the AI Mode block from Google Search results.",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://www.google.com/*",
+        "*://google.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
